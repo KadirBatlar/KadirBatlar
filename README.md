@@ -31,21 +31,3 @@ Currently, I'm focusing on **ASP.NET Core**, **Microservices**, **Clean Architec
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📌 Goals
-
-* Become a highly skilled **Backend Architect**
-* Contribute to Open Source
-* Master software architecture and system design
-* Build products that people actually use
-
----
-
-## 🤝 Let's Connect
-
-* 💼 LinkedIn: https://www.linkedin.com/in/kadir-batlar/
-* 📫 Feel free to connect, collaborate, or discuss software development.
-
-> *"Great software is built through consistency, curiosity, and continuous learning."*
